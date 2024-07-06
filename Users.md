@@ -30,7 +30,7 @@ Requires session cookie.
 ## Gift Currency
 Adds currency to a user's account.
 ### Authentication
-Requires session cookie to administrator account.
+Requires session cookie to an administrator account.
 ### URL
 `POST api/users/add_currency`
 ### Form Data
