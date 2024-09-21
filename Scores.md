@@ -52,7 +52,7 @@ None.
 ***
 
 ## Submit Score
-Submits a score.
+Submits a score and returns the player's new index. Returns `-1` on errors.
 ### Authentication
 Requires a Steam authentication ticket.
 ### URL
@@ -76,9 +76,7 @@ Requires a Steam authentication ticket.
 
 ### Example Response
 ```
-{
-   "NewIndex":0
-}
+0
 ```
 
 ***
