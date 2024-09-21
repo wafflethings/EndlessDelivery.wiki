@@ -6,9 +6,7 @@ None.
 `POST api/auth/steam/login`
 ### Example Body Data
 ```
-{
-   "AuthTicket":"[redacted AuthTicket]"
-}
+[redacted: [AuthTicket string](https://partner.steamgames.com/doc/api/ISteamUser#GetAuthSessionTicket) (with dashes removed)]
 ```
 
 ### Response
@@ -16,7 +14,5 @@ None.
 
 ### Example Response
 ```
-{
-   "Token":"[redacted token]"
-}
+[redacted token string]
 ```
