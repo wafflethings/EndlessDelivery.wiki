@@ -8,7 +8,7 @@ None.
 |Parameter|Type|Description|Requirement|
 |---|---|---|---|
 |start|int|Start index.|Required|
-|count|int|Score amount (cap of 10).|Required|
+|count|int|Score amount.|Required|
 ### Response
 `200 OK`
 ### Example Response
