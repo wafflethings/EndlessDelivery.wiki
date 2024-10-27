@@ -19,16 +19,47 @@ None.
 
 ***
 
+## Get Loadout
+Gets the user's cosmetics.
+### Authentication
+Requires session cookie.
+### URL
+`GET api/users/items/get_loadout`
+
+### Response
+`200 OK`
+
+### Example Response
+```
+{
+    "BannerId": "banner_default"
+    "RevolverIds": [
+        null,
+        "revolver_test",
+        null
+    ]
+}
+```
+
+***
+
 ## Set Loadout
 Sets the user's cosmetics.
 ### Authentication
 Requires session cookie.
 ### URL
-`GET api/users/items/set_loadout`
-### Form Data
-|Parameter|Type|Description|Requirement|
-|---|---|---|---|
-|loadout|InventoryLoadout (json)|The items in json.|Required|
+`POST api/users/items/set_loadout`
+### Example Body Data
+```
+{
+    "BannerId": "banner_default"
+    "RevolverIds": [
+        null,
+        "revolver_test",
+        null
+    ]
+}
+```
 
 ### Response
 `200 OK`
@@ -41,10 +72,8 @@ Purchases a currently active item.
 Requires session cookie.
 ### URL
 `POST api/users/items/buy_item`
-### Form Data
-|Parameter|Type|Description|Requirement|
-|---|---|---|---|
-|item_id|string|The item's ID.|Required|
+### Example Body Data
+`banner_default`
 
 ### Response
 `200 OK`
