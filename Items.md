@@ -34,9 +34,9 @@ Requires session cookie.
 {
     "BannerId": "banner_default"
     "RevolverIds": [
-        null,
+        "",
         "revolver_test",
-        null
+        ""
     ]
 }
 ```
@@ -54,9 +54,9 @@ Requires session cookie.
 {
     "BannerId": "banner_default"
     "RevolverIds": [
-        null,
+        "",
         "revolver_test",
-        null
+        ""
     ]
 }
 ```
