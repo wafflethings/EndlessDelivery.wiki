@@ -1,3 +1,16 @@
+## Get Achievements
+Gets a json array of owned achievements, with unlock times and achievement IDs.
+### Authentication
+None.
+### URL
+`GET api/users/get_achievements`
+### Query Parameters
+|Parameter|Type|Description|Requirement|
+|---|---|---|---|
+|steamId|ulong|User's Steam ID.|Required|
+### Response
+`200 OK`
+
 ## Clear Token
 Removes the current token from cache. Used when logging out.
 ### Authentication
