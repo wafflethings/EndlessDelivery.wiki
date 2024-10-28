@@ -4,7 +4,7 @@ Checks if an update is needed.
 None.
 ### URL
 `GET api/cms/update_required`
-### Form Data
+### Query Parameters
 |Parameter|Type|Description|Requirement|
 |---|---|---|---|
 |lastUpdate|DateTime|The last time you updated.|Required|
