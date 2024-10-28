@@ -4,7 +4,7 @@ Gets a range of scores.
 None.
 ### URL
 `GET api/scores/get_range`
-### Form Data
+### Query Parameters
 |Parameter|Type|Description|Requirement|
 |---|---|---|---|
 |start|int|Start index.|Required|
@@ -38,7 +38,7 @@ Gets a user's leaderboard position.
 None.
 ### URL
 `GET api/scores/get_position`
-### Form Data
+### Query Parameters
 |Parameter|Type|Description|Requirement|
 |---|---|---|---|
 |steamId|ulong|User's Steam ID.|Required|
