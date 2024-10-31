@@ -76,7 +76,19 @@ Requires a Steam authentication ticket.
 
 ### Example Response
 ```
-0
+{
+   "SteamId": 0,
+   "Score":{
+      "Rooms":0,
+      "Kills":0,
+      "Deliveries":0,
+      "Time":0
+   },
+   "Index": 0,
+   "CountryIndex": 0,
+   "Difficulty": 0,
+   "Date": "2012-03-19T07:22Z"
+}
 ```
 
 ***
