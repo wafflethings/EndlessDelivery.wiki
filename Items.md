@@ -66,6 +66,32 @@ Requires session cookie.
 
 ***
 
+## Get Inventory
+Gets a user's leaderboard position.
+### Authentication
+None.
+### URL
+`GET api/scores/get_inventory`
+### Query Parameters
+|Parameter|Type|Description|Requirement|
+|---|---|---|---|
+|steamId|ulong|User's Steam ID.|Required|
+### Response
+`200 OK`
+### Example Response
+```
+{
+    "BannerId": "banner_default"
+    "RevolverIds": [
+        "",
+        "revolver_test",
+        ""
+    ]
+}
+```
+
+***
+
 ## Buy Item
 Purchases a currently active item.
 ### Authentication
