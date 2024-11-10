@@ -51,6 +51,34 @@ None.
 
 ***
 
+## Get Score
+Gets a user's leaderboard score.
+### Authentication
+None.
+### URL
+`GET api/scores/get_score`
+### Query Parameters
+|Parameter|Type|Description|Requirement|
+|---|---|---|---|
+|steamId|ulong|User's Steam ID.|Required|
+### Response
+`200 OK`
+### Example Response
+```
+{
+   "Score":{
+      "Rooms":0,
+      "Kills":0,
+      "Deliveries":0,
+      "Time":0
+   },
+   "Difficulty":0,
+   "Version":"1.0.0"
+}
+```
+
+***
+
 ## Submit Score
 Submits a score and returns the player's new index. Returns `-1` on errors.
 ### Authentication
