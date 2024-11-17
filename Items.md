@@ -25,6 +25,10 @@ Gets the user's cosmetics.
 Requires session cookie.
 ### URL
 `GET api/users/items/get_loadout`
+### Query Parameters
+|Parameter|Type|Description|Requirement|
+|---|---|---|---|
+|steamId|ulong|User's Steam ID.|Required|
 
 ### Response
 `200 OK`
@@ -67,7 +71,7 @@ Requires session cookie.
 ***
 
 ## Get Inventory
-Gets a user's leaderboard position.
+Gets a user's inventory.
 ### Authentication
 None.
 ### URL
